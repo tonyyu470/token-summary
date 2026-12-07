@@ -1,0 +1,6 @@
+interface:
+  display_name: "token summary"
+  short_description: "汇总 AI 创作足迹，生成有代表作和关键词的年度分享图"
+  default_prompt: "使用 $token-summary 生成我的 AI 创作年度总结，先检查可用数据，再提供唱片、邮票和回声三种分享图。"
+policy:
+  allow_implicit_invocation: true

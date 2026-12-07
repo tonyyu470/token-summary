@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+dist/
+.test-data/
+.env
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+reports/

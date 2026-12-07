@@ -1,0 +1,2 @@
+# Keep upstream font licenses byte-for-byte, including their original whitespace.
+skills/token-summary/assets/fonts/*OFL.txt -text -whitespace
